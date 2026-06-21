@@ -1,5 +1,11 @@
 # Marc Isip UI Garden
 
+## Clone 
+
+```bash
+https://github.com/marcisip35/Coding-Assignment-12-Web-Component-Library---RRC.git
+```
+
 ## Local Setup
 
 Run these commands inside the project folder:
